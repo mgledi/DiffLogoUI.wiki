@@ -1,6 +1,6 @@
-DiffLogo.com provides a web-frontend for the R package DiffLogo (https://github.com/mgledi/DiffLogo, https://bioconductor.org/packages/release/bioc/html/DiffLogo.html).  
+DiffLogo.com provides a web-frontend for the R package [DiffLogo](https://github.com/mgledi/DiffLogo) ([Bioconductor](https://bioconductor.org/packages/release/bioc/html/DiffLogo.html)).  
 
-This wiki describes how to use diffLogo.com. 
+DiffLogo.com 
 
 - one page app
 - upload motifs, one motif per file (support drag and drop)
