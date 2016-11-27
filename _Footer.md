@@ -1,1 +1,1 @@
-Citation:
+Citation: Nettling, Martin, et al. "DiffLogo: a comparative visualization of sequence motifs." _BMC bioinformatics_ 16.1 (2015): 1.
