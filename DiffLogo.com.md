@@ -1,4 +1,4 @@
-Welcome to the DiffLogo.om wiki!
+DiffLogo.com provides a web-frontend for the R package DiffLogo (https://github.com/mgledi/DiffLogo, https://bioconductor.org/packages/release/bioc/html/DiffLogo.html).  
 
 This wiki describes how to use diffLogo.com. 
 
