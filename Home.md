@@ -6,7 +6,7 @@ DiffLogo.com calculates Sequence Logos directly after a file was uploaded and va
 
 ## Results
 ### Difference logo
-If the user has selected only two motifs then diffLogo.com will create one single difference logo. A difference logo illustrates the differences between highly similar motifs such as binding motifs of transcription factors from different species. It displays position-specific differences of symbol distributions by a stack of symbols.
+If the user has selected only two motifs then diffLogo.com will create one single difference logo. A difference logo illustrates the differences between two motifs such as binding motifs of transcription factors from different species. It displays position-specific differences of symbol distributions by a stack of symbols.
 The stack height is proportional to the difference of the symbol distributions quantified by the Jensen-Shannon divergence. The Jensen-Shannon divergence is zero in the case of two identical base distributions and 1 in the case of two maximally different base distributions. 
 
 ### DiffLogoTable
