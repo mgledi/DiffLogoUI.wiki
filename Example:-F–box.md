@@ -4,4 +4,4 @@ We plot the sequence logos and difference logos of F-box domains from the four g
 
 ![F-Box](https://github.com/mgledi/DiffLogoUI/raw/master/example_fbox/fbox.png) 
 
-A more detailed comparison of the the middle section of the motifs from metazoa, fungi, and viridiplantae can be found [here](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0767-x#Sec11)
+A more detailed comparison of the the middle section of the motifs from metazoa, fungi, and viridiplantae can be found in [Nettling et al. 2015](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0767-x#Sec11)
