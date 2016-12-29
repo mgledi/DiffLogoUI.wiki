@@ -1,1 +1,0 @@
-![F-Box](https://github.com/mgledi/DiffLogoUI/raw/master/example_fbox/fbox.png) 
