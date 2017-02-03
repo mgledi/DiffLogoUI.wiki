@@ -10,7 +10,7 @@ A PFM (Position Frequency Matrix) file consists _A_ lines and _M_ tab separated 
 ### Homer
 The Homer toolbox is designed for the analysis of next-generation sequencing data and the discovery of sequence motifs (http://homer.salk.edu/homer/).
 The Homer toolbox introduces the Homer file format (http://homer.salk.edu/homer/ngs/formats.html).
-The file extension indicating Homer files is **.homer**.  Examples can be found here: http://homer.salk.edu/homer/motif/HomerMotifDB/homerResults.html.
+The file extension indicating Homer files is **.motif**.  Examples can be found here: http://homer.salk.edu/homer/motif/HomerMotifDB/homerResults.html.
 
 ### PWM
 A PWM file consists _A_ lines and _M_ tab separated columns, where _A_ denotes the number of symbols of the alphabet and _M_ denotes the length of the motif. Each column must sum up to 1. An error is reported when a number can not be parsed or a column sums not up to one. The file extension indicating PWM files is **.pwm**.  Examples can be found here: https://github.com/mgledi/DiffLogo/tree/master/inst/extdata/pwm.
