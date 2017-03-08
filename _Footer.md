@@ -1,2 +1,2 @@
-Citation: Nettling, Martin, et al. "DiffLogo: a comparative visualization of sequence motifs." _BMC bioinformatics_ 16.1 (2015): 1.
+Citation: Nettling, Treutler, et al. "DiffLogo: a comparative visualization of sequence motifs." _BMC bioinformatics_ 16.1 (2015): 1.
 [DOI: 10.1186/s12859-015-0767-x](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0767-x)
