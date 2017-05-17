@@ -3,7 +3,7 @@ WebDiffLogo can be configured as follows. There are a number of properties for t
 ### Method for height of a stack
 The user is able to select the measure for the quantification of symbol distribution differences which determines the heigth of each symbol stack in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
 
-# Shannon-Divergence
+##### Shannon-Divergence
 # Sum of absolute probabilitiy differences
 # Sum of absolute IC differences
 # Loss of absolute IC differences
