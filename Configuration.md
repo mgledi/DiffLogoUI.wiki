@@ -4,6 +4,10 @@ WebDiffLogo can be configured as follows. There are a number of properties for t
 The user is able to select the measure for the quantification of symbol distribution differences which determines the heigth of each symbol stack in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
 
 #### Shannon-Divergence
+The  Jensen–Shannon  divergence  is  a  measure  for  the  difference  of  two  probability  distributions based on information theory.  The Jensen–Shannon divergence at position
+
+This measure is symmetric and limited to [0, 1]. This measure especially emphasizes large distribution differences.
+
 #### Sum of absolute probabilitiy differences
 #### Sum of absolute IC differences
 #### Loss of absolute IC differences
