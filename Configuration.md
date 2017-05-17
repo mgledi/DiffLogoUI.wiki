@@ -5,7 +5,7 @@ The user is able to select the measure for the quantification of symbol distribu
 
 #### Shannon-Divergence
 The  Jensen–Shannon  divergence  is  a  measure  for  the  difference  of  two  probability  distributions based on information theory.  The Jensen–Shannon divergence at position
-
+`bla`
 This measure is symmetric and limited to [0, 1]. This measure especially emphasizes large distribution differences.
 
 #### Sum of absolute probabilitiy differences
