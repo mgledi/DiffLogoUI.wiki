@@ -9,11 +9,11 @@ The Jensen–Shannon  divergence is a measure for the difference of two probabil
 #### Sum of absolute probability differences
 The Sum of absolute probability differences is a measure for the absolute change of probabilities between two probability distributions. The Sum of absolute probability differences is symmetric and limited to [0, 2]. This measure especially emphasizes large changes of probabilities.
 
-#### Sum of absolute IC differences
+#### Sum of absolute information content (IC) differences
 The Sum of absolute IC differences is a measure for the absolute change of information content between two probability distributions. The Sum of absolute IC differences is symmetric and limited to [0, 2 * log2(alphabet size)]. This measure especially emphasizes large changes of information content.
 
-#### Loss of absolute IC differences
-The Loss of absolute IC differences is a measure for the absolute change of information content relative to the average information content of two probability distributions. The Loss of absolute IC differences is limited to $[0, 2 * \log_2(|\alphabet|)]$. This measure especially emphasizes large changes of information content relative to the information content of the given distributions.
+#### Loss of absolute information content (IC) differences
+The Loss of absolute IC differences is a measure for the absolute change of information content relative to the average information content of two probability distributions. The Loss of absolute IC differences is limited to [0, 2*log2(alphabet size)]. This measure especially emphasizes large changes of information content relative to the information content of the given distributions.
 
 ### Method for height of a symbol
 The user is able to select the measure for the determination of symbol sizes in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
