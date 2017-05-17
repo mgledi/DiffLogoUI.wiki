@@ -4,21 +4,26 @@ WebDiffLogo can be configured as follows. There are a number of properties for t
 The user is able to select the measure for the quantification of symbol distribution differences which determines the heigth of each symbol stack in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
 
 #### Shannon-Divergence
-The  Jensen–Shannon  divergence  is  a  measure  for  the  difference  of  two  probability  distributions based on information theory.  The Jensen–Shannon divergence at position
+The Jensen–Shannon  divergence is a measure for the difference of two probability distributions based on information theory. This measure is symmetric and limited to [0, 1]. This measure especially emphasizes large distribution differences.
 
-$\gamma$
+#### Sum of absolute probability differences
+The Sum of absolute probability differences is a measure for the absolute change of probabilities between two probability distributions. The Sum of absolute probability differences is symmetric and limited to [0, 2]. This measure especially emphasizes large changes of probabilities.
 
-This measure is symmetric and limited to [0, 1]. This measure especially emphasizes large distribution differences.
-
-#### Sum of absolute probabilitiy differences
 #### Sum of absolute IC differences
+The Sum of absolute IC differences is a measure for the absolute change of information content between two probability distributions. The Sum of absolute IC differences is symmetric and limited to [0, 2 * log2(alphabet size)]. This measure especially emphasizes large changes of information content.
+
 #### Loss of absolute IC differences
+The Loss of absolute IC differences is a measure for the absolute change of information content relative to the average information content of two probability distributions. The Loss of absolute IC differences is limited to $[0, 2 * \log_2(|\alphabet|)]$. This measure especially emphasizes large changes of information content relative to the information content of the given distributions.
 
 ### Method for height of a symbol
 The user is able to select the measure for the determination of symbol sizes in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
 
 #### Normalized difference of probabilities
-#### Difference of ICs
+The Normalized difference of probabilities is a measure for the change of symbol-specific probability relative to the sum of absolute symbol-specific probability differences of the given probability distributions.
+The Normalized difference of probabilities is antisymmetric and limited to [-1/2, 1/2]. This measure especially emphasizes a large change of symbol-probability. For each position of the difference logo, the height of the symbol stack with negative values is equal to the height of the symbol stack with positive values, because each gain of symbol--probability implies a loss of probability for the remaining symbols and vice versa.
+
+#### Difference of information contents (ICs)
+The Difference of information contents is a measure for the symbol-specific change of information content relative to the sum of absolute symbol-specific differences of information content of the given probability distributions. The Difference of information contents is antisymmetric and limited to [−1, 1]. This measure especially emphasizes a large change of symbol-specific information content.
 
 ### Display sequence logos
 If checked, the sequence logos of the input motifs will be displayed on top of the table of difference logos. This option applies only in case of more than two input motifs.
