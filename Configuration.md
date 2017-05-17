@@ -4,15 +4,15 @@ WebDiffLogo can be configured as follows. There are a number of properties for t
 The user is able to select the measure for the quantification of symbol distribution differences which determines the heigth of each symbol stack in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
 
 #### Shannon-Divergence
-# Sum of absolute probabilitiy differences
-# Sum of absolute IC differences
-# Loss of absolute IC differences
+#### Sum of absolute probabilitiy differences
+#### Sum of absolute IC differences
+#### Loss of absolute IC differences
 
 ### Method for height of a symbol
 The user is able to select the measure for the determination of symbol sizes in the difference logo. Depending on the measure, different properties are emphasized. There are the following measures.
 
-# Normalized difference of probabilities
-# Difference of ICs
+#### Normalized difference of probabilities
+#### Difference of ICs
 
 ### Display sequence logos
 If checked, the sequence logos of the input motifs will be displayed on top of the table of difference logos. This option applies only in case of more than two input motifs.
