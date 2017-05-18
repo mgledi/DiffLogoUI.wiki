@@ -6,23 +6,23 @@ The user is able to select the measure for the quantification of symbol distribu
 **Shannon-Divergence**
 The Jensen–Shannon  divergence is a measure for the difference of two probability distributions based on information theory. This measure is symmetric and limited to [0, 1]. This measure especially emphasizes large distribution differences. Please find mathematical details in section 3.1.1 in [here](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf).
 
-#### Sum of absolute probability differences
+**Sum of absolute probability differences**
 The Sum of absolute probability differences is a measure for the absolute change of probabilities between two probability distributions. The Sum of absolute probability differences is symmetric and limited to [0, 2]. This measure especially emphasizes large changes of probabilities. Please find mathematical details in section 3.1.4 in [here](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf).
 
-#### Sum of absolute information content (IC) differences
+**Sum of absolute information content (IC) differences**
 The Sum of absolute IC differences is a measure for the absolute change of information content between two probability distributions. The Sum of absolute IC differences is symmetric and limited to [0, 2*log2(alphabet size)]. This measure especially emphasizes large changes of information content. Please find mathematical details in section 3.1.2 in [here](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf).
 
-#### Loss of absolute information content (IC) differences
+**Loss of absolute information content (IC) differences**
 The Loss of absolute IC differences is a measure for the absolute change of information content relative to the average information content of two probability distributions. The Loss of absolute IC differences is limited to [0, 2*log2(alphabet size)]. This measure especially emphasizes large changes of information content relative to the information content of the given distributions. Please find mathematical details in section 3.1.3 in [here](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf).
 
 ### Method for height of a symbol
 The user is able to select the measure for the determination of symbol sizes in the difference logo. Depending on the measure, different properties are emphasized. Please find the mathematical details in section 3.2 in [Additional File 1](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf) of the [DiffLogo publication](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-015-0767-x). There are the following measures.
 
-#### Normalized difference of probabilities
+**Normalized difference of probabilities**
 The Normalized difference of probabilities is a measure for the change of symbol-specific probability relative to the sum of absolute symbol-specific probability differences of the given probability distributions.
 The Normalized difference of probabilities is antisymmetric and limited to [-1/2, 1/2]. This measure especially emphasizes a large change of symbol-probability. For each position of the difference logo, the height of the symbol stack with negative values is equal to the height of the symbol stack with positive values, because each gain of symbol--probability implies a loss of probability for the remaining symbols and vice versa. Please find mathematical details in section 3.2.1 in [here](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf).
 
-#### Difference of information contents (ICs)
+**Difference of information contents (ICs)**
 The Difference of information contents is a measure for the symbol-specific change of information content relative to the sum of absolute symbol-specific differences of information content of the given probability distributions. The Difference of information contents is antisymmetric and limited to [−1, 1]. This measure especially emphasizes a large change of symbol-specific information content. Please find mathematical details in section 3.2.2 in [here](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf).
 
 ### Display sequence logos
