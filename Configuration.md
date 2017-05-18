@@ -1,7 +1,7 @@
 WebDiffLogo can be configured as follows. There are a number of properties for the mode of motif analysis as well as the visualization of the result.
 
 ### Method for height of a stack
-The user is able to select the measure for the quantification of symbol distribution differences which determines the heigth of each symbol stack in the difference logo. Depending on the measure, different properties are emphasized. Please find the mathematical details in section 3.1 in Additional File 1 of the DiffLogo publication (DOI: 10.1186/s12859-015-0767-x). There are the following measures.
+The user is able to select the measure for the quantification of symbol distribution differences which determines the heigth of each symbol stack in the difference logo. Depending on the measure, different properties are emphasized. Please find the mathematical details in section 3.1 in [Additional File 1](https://static-content.springer.com/esm/art%3A10.1186%2Fs12859-015-0767-x/MediaObjects/12859_2015_767_MOESM1_ESM.pdf) of the [DiffLogo publication](DOI: 10.1186/s12859-015-0767-x). There are the following measures.
 
 #### Shannon-Divergence
 The Jensen–Shannon  divergence is a measure for the difference of two probability distributions based on information theory. This measure is symmetric and limited to [0, 1]. This measure especially emphasizes large distribution differences.
